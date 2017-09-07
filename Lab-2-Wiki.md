@@ -1,5 +1,7 @@
 **This is David Saiyan's lab 2 wiki page. **
 
+The repository can be found [here.](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/tree/master/Lab2/Lab2_DavidSaiyan_UI)
+
 **Description:**
 I have created a 4-page angular app with a mock login screen that uses local storage to log a person in once they register an account. 
 
