@@ -4,7 +4,8 @@ The application is an app that the user can log in to by either creating an acco
 
 Once the user logs in, the app will take them to a page where they can search for the top trending youtube videos and select a language to translate the text into. The videos will automatically update to display their description and titles in the selected language. 
 
-Screenshots
+**Screenshots**
+
 The user is first greeted by this login screen, which allows them to login with Facebook or Google, or to create a local account and use that as their log-in:
 ![](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/blob/master/Lab3/screenshots/login_screen.png)
 ![](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/blob/master/Lab3/screenshots/login_screen_02.png)
