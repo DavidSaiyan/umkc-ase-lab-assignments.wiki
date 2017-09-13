@@ -1,4 +1,6 @@
-This is David Saiyan's lab 3 wiki page.
+**This is David Saiyan's lab 3 wiki page.**
+
+The link to the Lab 3 Repository is [here](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/tree/master/Lab3).
 
 The application is an app that the user can log in to by either creating an account, or using one of their social media accounts. (Google or Facebook)
 
