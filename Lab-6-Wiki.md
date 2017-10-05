@@ -18,10 +18,12 @@ when the user run a knowledge search, the results will pop up on the bottom left
 ![](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/blob/master/Lab6/lab6/screenshots/searched%20dog.png)
 
 mobile view:
+
 ![](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/blob/master/Lab6/lab6/screenshots/searched%20dog%20mobile.png)
 
 when the user clicks on a search result, the Custom Search API results will pop up on the right side:
 ![](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/blob/master/Lab6/lab6/screenshots/search%20dog%20clicked.png)
 
 mobile view:
+
 ![](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/blob/master/Lab6/lab6/screenshots/search%20dog%20clicked%20mobile.png)
