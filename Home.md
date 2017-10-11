@@ -4,9 +4,9 @@ Lab 1: [Lab 1 Repo](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignm
 
 Lab 2: [Lab 2 Wiki](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/wiki/Lab-2-Wiki)
 
-Lab 3: [Lab 3 Wiki](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/wiki/Lab-3-Wiki!)
+Lab 3: [Lab 3 Wiki](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/wiki/Lab-3-Wiki)
 
-Lab 4: [Lab 4 Wiki](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/wiki/Lab-4-Wiki)
+Lab 4: [Lab 4 Wiki](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/wiki/Lab-4-Wiki!)
 
 Lab 5: [Lab 5 Wiki](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/wiki/Lab-5-Wiki)
 
