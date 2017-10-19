@@ -2,6 +2,8 @@ This is the Lab 8 Wiki
 
 # **Node JS API and Angular UI Project**
 
+[Link to the repository!](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/tree/master/Lab8)
+
 This project is a 2 part project and contains an API piece and a UI piece. When navigating to the 'Node' and 'UI' folder you must first run the command 'npm install' to install dependencies, then you can run the projects.
 
 To run the node project please move to the folder called 'Node' and open your command prompt and type in 'Node server.js' to start the node server. Once the server is started, you can access the node api with the url:
