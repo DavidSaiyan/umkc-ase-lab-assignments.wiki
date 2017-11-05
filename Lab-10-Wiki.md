@@ -2,7 +2,7 @@
 
 This point of this lab is to create a smart watch application, and to deploy a rest service that can be accessed from anywhere. 
 
-The SmartWatch app repo for this lab can be found [here](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/tree/master/Lab10/).
+The SmartWatch app repo for this lab can be found [here](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/tree/master/Lab10/). (Still working on it, will update repo soon)
 
 The Repo for the heroku app deployment is at [this](https://github.com/DavidSaiyan/Lab10Deploy) location.
 
