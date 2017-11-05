@@ -13,3 +13,9 @@ Lab 5: [Lab 5 Wiki](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignm
 Lab 6: [Lab 6 Wiki](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/wiki/Lab-6-Wiki)
 
 Lab 7: [Lab 7 Wiki](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/wiki/Lab-7-Wiki!)
+
+Lab 8: [Lab 8 Wiki](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/wiki/Lab-8-Wiki)
+
+Lab 9: [Lab 9 Wiki](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/wiki/Lab-9-Wiki)
+
+Lab 10: [Lab 10 Wiki](https://github.com/DavidSaiyan/cs5551_DavidSaiyan_LabAssignments/wiki/Lab-10-Wiki)
